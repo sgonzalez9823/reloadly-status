@@ -12,11 +12,11 @@ sites:
   - name: Topups Service
     url: https://topups.reloadly.com
     expectedStatusCodes:
-      - 401   
+      - 401
   - name: Topups Sandbox Service
     url: https://topups-sandbox.reloadly.com
     expectedStatusCodes:
-      - 401       
+      - 401
   - name: Giftcards Service
     url: https://giftcards.reloadly.com
     expectedStatusCodes:
@@ -24,11 +24,11 @@ sites:
   - name: Giftcards Sandbox Service
     url: https://giftcards-sandbox.reloadly.com
     expectedStatusCodes:
-      - 401      
+      - 401
   - name: Portal Service
     url: https://portal2.reloadly.com
     expectedStatusCodes:
-      - 401          
+      - 401
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
@@ -42,8 +42,6 @@ status-website:
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
