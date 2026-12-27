@@ -1,7 +1,7 @@
 url: https://topups-sandbox.reloadly.com
-status: up
-code: 401
-responseTime: 292
-lastUpdated: 2026-12-27T02:17:53.115Z
+status: down
+code: 403
+responseTime: 16
+lastUpdated: 2026-12-27T08:44:42.613Z
 startTime: 2026-10-07T08:43:27.648Z
 generator: Upptime <https://github.com/upptime/upptime>
